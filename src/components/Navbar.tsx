@@ -73,8 +73,8 @@ export function Navbar() {
           <span className="relative flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/15 bg-navy-800">
             <img
               src={site.logo}
-              alt={`${site.shortName} logo`}
-              className="h-full w-full scale-[1.55] object-contain transition-transform duration-500 group-hover:scale-[1.7]" />
+              alt="MOTECH ENERGY logo"
+              className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
             
           </span>
           <span className="leading-tight">
