@@ -4,7 +4,7 @@ export const site = {
   motto: 'Engineering Intelligence. Powering Tomorrow.',
   email: 'motechembeddedengineering@gmail.com',
   phone: '+254791052537',
-  logo: "/MOTECH_COMPANY_LOGO_.png",
+  logo: "/motech-energy-icon.png",
   dashboardPreview: "/image.png",
 
   dashboardUrl:

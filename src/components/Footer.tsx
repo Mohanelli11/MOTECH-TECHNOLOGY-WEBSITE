@@ -59,8 +59,8 @@ export function Footer() {
               <span className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-xl border border-white/15 bg-navy-800">
                 <img
                   src={site.logo}
-                  alt={`${site.shortName} logo`}
-                  className="h-full w-full scale-[1.55] object-contain" />
+                  alt="MOTECH ENERGY logo"
+                  className="h-full w-full object-cover" />
                 
               </span>
               <span className="font-display text-[17px] font-extrabold tracking-tight text-white">

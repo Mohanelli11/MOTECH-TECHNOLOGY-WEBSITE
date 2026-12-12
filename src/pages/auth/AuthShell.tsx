@@ -25,7 +25,7 @@ export function AuthShell({ title, subtitle, children, footer }: AuthShellProps)
             <img
               src={site.logo}
               alt="MOTECH logo"
-              className="h-full w-full scale-[1.55] object-contain" />
+              className="h-full w-full object-cover" />
             
           </span>
           <span className="font-display text-lg font-extrabold tracking-tight text-white">
