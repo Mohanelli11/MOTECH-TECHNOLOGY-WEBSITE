@@ -121,7 +121,7 @@ export function StudentCheckout() {
               type="button"
               onClick={pay}
               disabled={busy || unavailable}
-              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy shadow-glow transition-colors hover:bg-electric-soft disabled:cursor-not-allowed disabled:opacity-60">
+              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent shadow-glow transition-colors hover:bg-electric-soft disabled:cursor-not-allowed disabled:opacity-60">
               
                 {busy ? <Loader2Icon size={16} className="animate-spin" /> : <LockIcon size={15} />}
                 {busy ? 'Opening Paystack…' : `Pay ${formatKes(project.price)} with Paystack`}

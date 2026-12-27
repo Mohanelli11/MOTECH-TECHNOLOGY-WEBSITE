@@ -96,7 +96,7 @@ export function Hero() {
                 <path
                   d="M2 8 Q150 0 298 8"
                   fill="none"
-                  stroke="#59C414"
+                  stroke="rgb(var(--c-accent2))"
                   strokeWidth="3"
                   strokeLinecap="round"
                   opacity="0.8" />
@@ -126,7 +126,7 @@ export function Hero() {
             
             <a
               href="#products"
-              className="group inline-flex items-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy shadow-glow transition-all hover:bg-electric-soft">
+              className="group inline-flex items-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent shadow-glow transition-all hover:bg-electric-soft">
               
               Explore Products
               <ArrowRightIcon

@@ -14,6 +14,7 @@ import {
 'lucide-react';
 import { navLinks, site } from '../data/site';
 import { useAuth } from '../contexts/AuthContext';
+import { ThemeSwitcher } from './ThemeSwitcher';
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -143,6 +144,7 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <ThemeSwitcher />
           {user ?
           <div className="hidden items-center gap-2 sm:flex">
               {isAdmin ?
@@ -187,7 +189,7 @@ export function Navbar() {
           <button
             type="button"
             onClick={() => goToSection('#contact')}
-            className="hidden rounded-full bg-electric px-5 py-2.5 text-[13px] font-semibold text-navy shadow-glow transition-colors hover:bg-electric-soft lg:inline-flex">
+            className="hidden rounded-full bg-electric px-5 py-2.5 text-[13px] font-semibold text-on-accent shadow-glow transition-colors hover:bg-electric-soft lg:inline-flex">
             
             Request Demo
           </button>
@@ -268,10 +270,14 @@ export function Navbar() {
                 }
                 </li>
               </ul>
+              <div className="mt-3">
+                <p className="mb-2 px-1 font-mono text-[10px] uppercase tracking-[0.2em] text-silver-dark">Theme</p>
+                <ThemeSwitcher inline />
+              </div>
               <button
               type="button"
               onClick={() => goToSection('#contact')}
-              className="mt-3 block w-full rounded-full bg-electric px-5 py-3 text-center text-sm font-semibold text-navy">
+              className="mt-3 block w-full rounded-full bg-electric px-5 py-3 text-center text-sm font-semibold text-on-accent">
               
                 Request Demo
               </button>

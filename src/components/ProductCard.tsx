@@ -144,7 +144,7 @@ export function ProductCard({
             href={product.dashboard.url}
             target="_blank"
             rel="noreferrer noopener"
-            className="group mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy shadow-glow transition-all hover:bg-electric-soft sm:w-auto">
+            className="group mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent shadow-glow transition-all hover:bg-electric-soft sm:w-auto">
             
               <LayoutDashboardIcon size={17} />
               {product.dashboard.label}

@@ -137,7 +137,7 @@ export function AdminStudents() {
           <h2 className="font-display text-lg font-semibold text-white">Student projects</h2>
           <p className="mt-1 text-[13px] text-silver">Add projects for the “MOTECH for Engineering Students” marketplace. Only published projects are visible to students.</p>
         </div>
-        <button type="button" onClick={() => open(blank())} className="inline-flex items-center gap-2 rounded-full bg-electric px-5 py-2.5 text-[13px] font-semibold text-navy hover:bg-electric-soft">
+        <button type="button" onClick={() => open(blank())} className="inline-flex items-center gap-2 rounded-full bg-electric px-5 py-2.5 text-[13px] font-semibold text-on-accent hover:bg-electric-soft">
           <PlusIcon size={15} /> Add project
         </button>
       </div>
@@ -224,7 +224,7 @@ export function AdminStudents() {
           </div>
           {error && <p className="mt-4 text-[12.5px] text-red-300">{error}</p>}
           <div className="mt-5 flex flex-wrap gap-3">
-            <button type="button" onClick={save} disabled={busy} className="inline-flex items-center gap-2 rounded-full bg-electric px-6 py-2.5 text-[13px] font-semibold text-navy hover:bg-electric-soft disabled:opacity-60">
+            <button type="button" onClick={save} disabled={busy} className="inline-flex items-center gap-2 rounded-full bg-electric px-6 py-2.5 text-[13px] font-semibold text-on-accent hover:bg-electric-soft disabled:opacity-60">
               {busy && <Loader2Icon size={14} className="animate-spin" />} Save project
             </button>
             <button type="button" onClick={() => setDraft(null)} className="rounded-full border border-white/12 px-6 py-2.5 text-[13px] font-semibold text-silver hover:text-white">Cancel</button>

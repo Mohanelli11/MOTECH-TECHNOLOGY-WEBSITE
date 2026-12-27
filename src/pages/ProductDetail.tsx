@@ -76,7 +76,7 @@ export function ProductDetail() {
           <button
           type="button"
           onClick={purchase}
-          className="inline-flex items-center gap-2 rounded-full bg-electric px-6 py-3 text-[13px] font-semibold text-navy shadow-glow transition-colors hover:bg-electric-soft">
+          className="inline-flex items-center gap-2 rounded-full bg-electric px-6 py-3 text-[13px] font-semibold text-on-accent shadow-glow transition-colors hover:bg-electric-soft">
           
             <ShoppingCartIcon size={15} />
             Purchase this product
@@ -197,7 +197,7 @@ export function ProductDetail() {
             {owns ?
             <Link
               to="/portal/library"
-              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-tech px-5 py-3 text-[13px] font-semibold text-navy transition-colors hover:bg-tech-soft">
+              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-tech px-5 py-3 text-[13px] font-semibold text-on-accent transition-colors hover:bg-tech-soft">
               
                 Access in My Library
               </Link> :
@@ -223,7 +223,7 @@ export function ProductDetail() {
             <button
               type="button"
               onClick={purchase}
-              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-navy transition-colors hover:bg-electric-soft">
+              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-on-accent transition-colors hover:bg-electric-soft">
               
               <ShoppingCartIcon size={15} />
               Purchase

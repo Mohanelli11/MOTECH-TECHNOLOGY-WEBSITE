@@ -274,7 +274,7 @@ export function Contact() {
               <button
                 type="submit"
                 disabled={status === 'sending'}
-                className="inline-flex items-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy shadow-glow transition-all hover:bg-electric-soft disabled:cursor-not-allowed disabled:opacity-70">
+                className="inline-flex items-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent shadow-glow transition-all hover:bg-electric-soft disabled:cursor-not-allowed disabled:opacity-70">
                 
                 {status === 'sending' ?
                 <Loader2Icon size={17} className="animate-spin" /> :
@@ -287,7 +287,7 @@ export function Contact() {
               <button
                 type="button"
                 onClick={onWhatsApp}
-                className="inline-flex items-center gap-2 rounded-full border border-tech/40 bg-tech/10 px-6 py-3.5 text-sm font-semibold text-tech transition-colors hover:bg-tech hover:text-navy">
+                className="inline-flex items-center gap-2 rounded-full border border-tech/40 bg-tech/10 px-6 py-3.5 text-sm font-semibold text-tech transition-colors hover:bg-tech hover:text-on-accent">
                 
                 <MessageCircleIcon size={16} />
                 Send via WhatsApp

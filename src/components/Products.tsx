@@ -51,7 +51,7 @@ export function Products() {
             </div>
             <Link
               to="/students"
-              className="group inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy shadow-glow transition-all hover:bg-electric-soft">
+              className="group inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent shadow-glow transition-all hover:bg-electric-soft">
               
               Visit the marketplace
               <ArrowRightIcon size={17} className="transition-transform group-hover:translate-x-1" />

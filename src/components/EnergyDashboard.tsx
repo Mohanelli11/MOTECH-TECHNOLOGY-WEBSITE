@@ -85,7 +85,7 @@ export function EnergyDashboard() {
               href={site.dashboardUrl}
               target="_blank"
               rel="noreferrer noopener"
-              className="group mt-10 inline-flex items-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy shadow-glow transition-all hover:bg-electric-soft">
+              className="group mt-10 inline-flex items-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent shadow-glow transition-all hover:bg-electric-soft">
               
               <LayoutDashboardIcon size={17} />
               Open Energy Management Dashboard

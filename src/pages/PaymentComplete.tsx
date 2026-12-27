@@ -74,7 +74,7 @@ export function PaymentComplete() {
             </p>
             <Link
             to={libraryPath}
-            className="mt-6 inline-flex rounded-full bg-electric px-6 py-3 text-[13px] font-semibold text-navy hover:bg-electric-soft">
+            className="mt-6 inline-flex rounded-full bg-electric px-6 py-3 text-[13px] font-semibold text-on-accent hover:bg-electric-soft">
             
               {libraryPath === '/students/my-projects' ? 'Open my projects' : 'Open my library'}
             </Link>
@@ -87,7 +87,7 @@ export function PaymentComplete() {
               We haven’t received the confirmation yet. If you completed the payment, your licence will appear
               automatically within a few minutes — you don’t need to pay again.
             </p>
-            <Link to="/portal/orders" className="mt-6 inline-flex rounded-full bg-electric px-6 py-3 text-[13px] font-semibold text-navy">
+            <Link to="/portal/orders" className="mt-6 inline-flex rounded-full bg-electric px-6 py-3 text-[13px] font-semibold text-on-accent">
               View payment history
             </Link>
           </>
@@ -96,7 +96,7 @@ export function PaymentComplete() {
         <>
             <ShieldAlertIcon size={30} className="mx-auto text-red-300" />
             <p className="mt-4 text-[14px] text-silver">{message || 'The payment was not completed.'}</p>
-            <Link to="/store" className="mt-6 inline-flex rounded-full bg-electric px-6 py-3 text-[13px] font-semibold text-navy">
+            <Link to="/store" className="mt-6 inline-flex rounded-full bg-electric px-6 py-3 text-[13px] font-semibold text-on-accent">
               Back to the store
             </Link>
           </>

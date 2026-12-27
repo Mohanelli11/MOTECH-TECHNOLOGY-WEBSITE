@@ -74,7 +74,7 @@ export function StudentsHome() {
       <Link
         to="/register"
         state={{ from: '/students' }}
-        className="inline-flex items-center gap-2 rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-navy shadow-glow transition-colors hover:bg-electric-soft">
+        className="inline-flex items-center gap-2 rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-on-accent shadow-glow transition-colors hover:bg-electric-soft">
         
             <UserPlusIcon size={15} />
             Create student account
@@ -189,7 +189,7 @@ export function StudentsHome() {
                     <button
                   type="button"
                   onClick={() => buy(p.slug)}
-                  className="inline-flex items-center gap-2 rounded-full bg-electric px-4 py-2.5 text-[12.5px] font-semibold text-navy transition-colors hover:bg-electric-soft">
+                  className="inline-flex items-center gap-2 rounded-full bg-electric px-4 py-2.5 text-[12.5px] font-semibold text-on-accent transition-colors hover:bg-electric-soft">
                   
                       <ShoppingCartIcon size={14} />
                       Buy now

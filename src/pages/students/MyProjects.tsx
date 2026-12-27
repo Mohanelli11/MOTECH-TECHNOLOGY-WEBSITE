@@ -43,7 +43,7 @@ export function MyProjects() {
       <div className="glass rounded-2xl p-12 text-center">
           <p className="font-display text-lg font-semibold text-white">No projects yet</p>
           <p className="mx-auto mt-2 max-w-md text-[13.5px] text-silver">Projects you buy will appear here with a download button.</p>
-          <Link to="/students" className="mt-6 inline-flex rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-navy hover:bg-electric-soft">Browse projects</Link>
+          <Link to="/students" className="mt-6 inline-flex rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-on-accent hover:bg-electric-soft">Browse projects</Link>
         </div> :
 
       <ul className="space-y-4">
@@ -64,7 +64,7 @@ export function MyProjects() {
                 type="button"
                 onClick={() => download(o.productId)}
                 disabled={busy === o.productId}
-                className="inline-flex items-center gap-2 rounded-full bg-electric px-5 py-2.5 text-[13px] font-semibold text-navy transition-colors hover:bg-electric-soft disabled:opacity-60">
+                className="inline-flex items-center gap-2 rounded-full bg-electric px-5 py-2.5 text-[13px] font-semibold text-on-accent transition-colors hover:bg-electric-soft disabled:opacity-60">
                 
                     {busy === o.productId ? <Loader2Icon size={15} className="animate-spin" /> : <DownloadIcon size={15} />}
                     Download
