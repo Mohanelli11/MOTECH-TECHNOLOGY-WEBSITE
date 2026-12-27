@@ -156,7 +156,7 @@ export function AdminDocumentation() {
             type="button"
             onClick={upload}
             disabled={busy || !form.title || !productId}
-            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-navy transition-colors hover:bg-electric-soft disabled:opacity-60">
+            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-on-accent transition-colors hover:bg-electric-soft disabled:opacity-60">
             
             {busy && <Loader2Icon size={15} className="animate-spin" />}
             Upload to protected storage

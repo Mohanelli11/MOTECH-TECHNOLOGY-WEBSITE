@@ -7,6 +7,20 @@
     <link rel="shortcut icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07111F" />
+    <script>
+      // Apply the saved theme before first paint so the page never flashes the wrong colours.
+      (function () {
+        try {
+          var t = localStorage.getItem('motech_theme');
+          if (['dark', 'light', 'business', 'gold'].indexOf(t) > -1) {
+            document.documentElement.setAttribute('data-theme', t);
+            var bars = { dark: '#07111F', light: '#F4F7FB', business: '#0F1115', gold: '#0A0805' };
+            document.querySelector('meta[name="theme-color"]').setAttribute('content', bars[t]);
+          }
+        } catch (e) {}
+      })();
+    </script>
     <title>MOTECH Technology Website</title>
   </head>
   <body>

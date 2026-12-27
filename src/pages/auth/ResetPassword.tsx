@@ -9,7 +9,7 @@ const field =
 'w-full rounded-xl border border-white/12 bg-navy-800/70 px-4 py-3 text-[14px] text-white placeholder:text-silver-dark/70 outline-none transition-colors focus:border-electric/70';
 
 const primaryBtn =
-'inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy transition-colors hover:bg-electric-soft disabled:opacity-70';
+'inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent transition-colors hover:bg-electric-soft disabled:opacity-70';
 
 /**
  * Password reset when accounts live in the shared database: a reset LINK is emailed to the
@@ -248,7 +248,7 @@ function LocalReset() {
           <button
           type="submit"
           disabled={busy}
-          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy transition-colors hover:bg-electric-soft disabled:opacity-70">
+          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent transition-colors hover:bg-electric-soft disabled:opacity-70">
           
             {busy && <Loader2Icon size={16} className="animate-spin" />}
             Send reset code
@@ -289,7 +289,7 @@ function LocalReset() {
           <button
           type="submit"
           disabled={busy}
-          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy transition-colors hover:bg-electric-soft disabled:opacity-70">
+          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent transition-colors hover:bg-electric-soft disabled:opacity-70">
           
             {busy && <Loader2Icon size={16} className="animate-spin" />}
             Set new password
@@ -308,7 +308,7 @@ function LocalReset() {
           <button
           type="button"
           onClick={() => navigate('/login')}
-          className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy transition-colors hover:bg-electric-soft">
+          className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent transition-colors hover:bg-electric-soft">
           
             Go to sign in
           </button>

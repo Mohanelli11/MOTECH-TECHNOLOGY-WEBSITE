@@ -57,7 +57,7 @@ export function Industries() {
               type: 'spring',
               stiffness: 320,
               damping: 14
-            }} className="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-navy-700 text-tech shadow-[0_0_0_0_rgba(89,196,20,0)] transition-shadow group-hover:shadow-glow-green">
+            }} className="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-navy-700 text-tech shadow-[0_0_0_0_transparent] transition-shadow group-hover:shadow-glow-green">
                   <Icon size={20} />
                 </motion.span>
                 <span className="text-[12.5px] font-medium leading-snug text-white">

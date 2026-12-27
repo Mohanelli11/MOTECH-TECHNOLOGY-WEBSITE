@@ -1,0 +1,88 @@
+/*
+ * MOTECH site themes. Values are "R G B" triplets so Tailwind can add opacity (bg-white/5, border-electric/40 ...).
+ * --c-fg is the main text colour (it is what `white` means in the class names), --c-bg* are the surfaces,
+ * --c-accent / --c-accent2 are the two brand accents, --c-on-accent is text drawn on an accent button.
+ * Dark is the default.
+ */
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --c-fg: 255 255 255;
+  --c-bg: 7 17 31;
+  --c-bg-950: 5 12 22;
+  --c-bg-800: 11 24 41;
+  --c-bg-700: 16 31 51;
+  --c-bg-600: 22 41 63;
+  --c-accent: 0 174 239;
+  --c-accent-soft: 95 210 247;
+  --c-accent2: 89 196 20;
+  --c-accent2-soft: 143 224 79;
+  --c-silver: 199 210 220;
+  --c-silver-dark: 138 153 168;
+  --c-on-accent: 7 17 31;
+  --c-body: 230 237 245;
+  --c-scroll: 22 41 63;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --c-fg: 11 24 41;
+  --c-bg: 244 247 251;
+  --c-bg-950: 233 239 246;
+  --c-bg-800: 255 255 255;
+  --c-bg-700: 234 240 247;
+  --c-bg-600: 217 227 238;
+  --c-accent: 0 119 182;
+  --c-accent-soft: 0 150 214;
+  --c-accent2: 47 133 8;
+  --c-accent2-soft: 70 160 20;
+  --c-silver: 61 79 99;
+  --c-silver-dark: 91 107 125;
+  --c-on-accent: 255 255 255;
+  --c-body: 20 33 51;
+  --c-scroll: 190 203 218;
+}
+
+:root[data-theme='business'] {
+  color-scheme: dark;
+  --c-fg: 243 244 246;
+  --c-bg: 15 17 21;
+  --c-bg-950: 10 11 14;
+  --c-bg-800: 23 26 33;
+  --c-bg-700: 30 35 44;
+  --c-bg-600: 42 48 59;
+  --c-accent: 91 155 255;
+  --c-accent-soft: 138 183 255;
+  --c-accent2: 52 195 160;
+  --c-accent2-soft: 104 220 192;
+  --c-silver: 182 189 201;
+  --c-silver-dark: 131 140 155;
+  --c-on-accent: 10 14 24;
+  --c-body: 226 229 235;
+  --c-scroll: 42 48 59;
+}
+
+:root[data-theme='gold'] {
+  color-scheme: dark;
+  --c-fg: 251 243 224;
+  --c-bg: 10 8 5;
+  --c-bg-950: 6 5 3;
+  --c-bg-800: 20 16 10;
+  --c-bg-700: 28 22 13;
+  --c-bg-600: 42 33 20;
+  --c-accent: 212 175 55;
+  --c-accent-soft: 240 207 101;
+  --c-accent2: 201 130 43;
+  --c-accent2-soft: 227 168 87;
+  --c-silver: 205 190 156;
+  --c-silver-dark: 154 139 104;
+  --c-on-accent: 26 18 3;
+  --c-body: 244 234 210;
+  --c-scroll: 42 33 20;
+}
+
+body {
+  background-color: rgb(var(--c-bg));
+  color: rgb(var(--c-body));
+  transition: background-color 0.25s ease, color 0.25s ease;
+}

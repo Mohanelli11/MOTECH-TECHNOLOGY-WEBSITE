@@ -86,7 +86,7 @@ export function StorePromo() {
         <div className="mt-10 flex flex-wrap items-center gap-3">
           <Link
             to="/store"
-            className="group inline-flex items-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy shadow-glow transition-colors hover:bg-electric-soft">
+            className="group inline-flex items-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent shadow-glow transition-colors hover:bg-electric-soft">
             
             Enter the MOTECH store
             <ArrowRightIcon

@@ -103,7 +103,7 @@ export function Profile() {
         <button
           type="submit"
           disabled={busy === 'profile'}
-          className="mt-6 inline-flex items-center gap-2 rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-navy transition-colors hover:bg-electric-soft disabled:opacity-70">
+          className="mt-6 inline-flex items-center gap-2 rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-on-accent transition-colors hover:bg-electric-soft disabled:opacity-70">
           
           {busy === 'profile' && <Loader2Icon size={15} className="animate-spin" />}
           Save changes

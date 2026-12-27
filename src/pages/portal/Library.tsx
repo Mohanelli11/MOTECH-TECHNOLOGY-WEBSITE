@@ -42,7 +42,7 @@ export function Library() {
         </p>
         <Link
           to="/store"
-          className="mt-6 inline-flex items-center gap-2 rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-navy transition-colors hover:bg-electric-soft">
+          className="mt-6 inline-flex items-center gap-2 rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-on-accent transition-colors hover:bg-electric-soft">
           
           <StoreIcon size={15} />
           Browse the store
@@ -125,7 +125,7 @@ export function Library() {
                 {order.status === 'awaiting_payment' && product &&
             <Link
               to={`/checkout/${product.slug}`}
-              className="inline-flex items-center gap-2 rounded-full bg-electric px-4 py-2.5 text-[12.5px] font-semibold text-navy transition-colors hover:bg-electric-soft">
+              className="inline-flex items-center gap-2 rounded-full bg-electric px-4 py-2.5 text-[12.5px] font-semibold text-on-accent transition-colors hover:bg-electric-soft">
               
                     Complete payment
                   </Link>

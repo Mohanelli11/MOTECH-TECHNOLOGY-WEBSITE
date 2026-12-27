@@ -93,7 +93,7 @@ export function StudentProjectDetail() {
               type="button"
               onClick={buy}
               disabled={project.status !== 'available'}
-              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy shadow-glow transition-colors hover:bg-electric-soft disabled:opacity-60">
+              className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent shadow-glow transition-colors hover:bg-electric-soft disabled:opacity-60">
               
                 <ShoppingCartIcon size={16} />
                 {project.status === 'available' ? user ? 'Buy now' : 'Sign in to buy' : 'Not available'}

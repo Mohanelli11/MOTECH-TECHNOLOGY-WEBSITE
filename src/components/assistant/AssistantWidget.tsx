@@ -126,7 +126,7 @@ export function AssistantWidget() {
         type="button"
         onClick={() => setOpen(true)}
         aria-label="Open the MOTECH assistant"
-        className="fixed bottom-5 right-4 z-[70] inline-flex items-center gap-2 rounded-full bg-electric px-4 py-3.5 text-[13px] font-semibold text-navy shadow-glow transition-colors hover:bg-electric-soft sm:right-6">
+        className="fixed bottom-5 right-4 z-[70] inline-flex items-center gap-2 rounded-full bg-electric px-4 py-3.5 text-[13px] font-semibold text-on-accent shadow-glow transition-colors hover:bg-electric-soft sm:right-6">
         
           <SparklesIcon size={17} />
           <span className="hidden sm:inline">Ask MOTECH</span>
@@ -187,7 +187,7 @@ export function AssistantWidget() {
                 <div
               className={`max-w-[88%] rounded-2xl px-4 py-3 text-[13px] leading-relaxed ${
               t.role === 'user' ?
-              'bg-electric text-navy' :
+              'bg-electric text-on-accent' :
               t.error ?
               'border border-red-400/30 bg-red-400/10 text-red-200' :
               'border border-white/10 bg-white/[0.04] text-silver'}`
@@ -261,7 +261,7 @@ export function AssistantWidget() {
               type="submit"
               disabled={busy || !input.trim()}
               aria-label="Send"
-              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-electric text-navy transition-colors hover:bg-electric-soft disabled:opacity-50">
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-electric text-on-accent transition-colors hover:bg-electric-soft disabled:opacity-50">
               
                 <SendIcon size={16} />
               </button>

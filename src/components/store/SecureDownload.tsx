@@ -74,7 +74,7 @@ export function SecureDownload({ file }: {file: ProtectedFile;}) {
         type="button"
         onClick={authorize}
         disabled={busy === 'grant'}
-        className="inline-flex items-center gap-2 rounded-full bg-electric px-4 py-2 text-[12.5px] font-semibold text-navy transition-colors hover:bg-electric-soft disabled:opacity-70">
+        className="inline-flex items-center gap-2 rounded-full bg-electric px-4 py-2 text-[12.5px] font-semibold text-on-accent transition-colors hover:bg-electric-soft disabled:opacity-70">
         
           {busy === 'grant' ?
         <Loader2Icon size={14} className="animate-spin" /> :
@@ -91,7 +91,7 @@ export function SecureDownload({ file }: {file: ProtectedFile;}) {
           type="button"
           onClick={redeem}
           disabled={busy === 'redeem'}
-          className="inline-flex items-center gap-2 rounded-full bg-tech px-4 py-2 text-[12.5px] font-semibold text-navy transition-colors hover:bg-tech-soft disabled:opacity-70">
+          className="inline-flex items-center gap-2 rounded-full bg-tech px-4 py-2 text-[12.5px] font-semibold text-on-accent transition-colors hover:bg-tech-soft disabled:opacity-70">
           
             {busy === 'redeem' ?
           <Loader2Icon size={14} className="animate-spin" /> :

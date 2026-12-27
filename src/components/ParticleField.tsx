@@ -27,6 +27,17 @@ export function ParticleField({ className = '' }: {className?: string;}) {
     let nodes: Node[] = [];
     let width = 0;
     let height = 0;
+    const rgb = (name: string, fallback: string) =>
+      getComputedStyle(document.documentElement).getPropertyValue(name).trim().replace(/\s+/g, ',') || fallback;
+    let cA = rgb('--c-accent', '0,174,239');
+    let cB = rgb('--c-accent-soft', '95,210,247');
+    let cG = rgb('--c-accent2', '89,196,20');
+    const onTheme = () => {
+      cA = rgb('--c-accent', '0,174,239');
+      cB = rgb('--c-accent-soft', '95,210,247');
+      cG = rgb('--c-accent2', '89,196,20');
+    };
+    window.addEventListener('motech-theme', onTheme);
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
     const resize = () => {
@@ -68,7 +79,7 @@ export function ParticleField({ className = '' }: {className?: string;}) {
           const dy = n.y - m.y;
           const dist = Math.hypot(dx, dy);
           if (dist < 130) {
-            ctx.strokeStyle = `rgba(0,174,239,${0.16 * (1 - dist / 130)})`;
+            ctx.strokeStyle = `rgba(${cA},${0.16 * (1 - dist / 130)})`;
             ctx.lineWidth = 0.7;
             ctx.beginPath();
             ctx.moveTo(n.x, n.y);
@@ -80,8 +91,8 @@ export function ParticleField({ className = '' }: {className?: string;}) {
         ctx.beginPath();
         ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
         ctx.fillStyle = n.green ?
-        'rgba(89,196,20,0.75)' :
-        'rgba(95,210,247,0.8)';
+        `rgba(${cG},0.75)` :
+        `rgba(${cB},0.8)`;
         ctx.fill();
       }
 
@@ -93,6 +104,7 @@ export function ParticleField({ className = '' }: {className?: string;}) {
     window.addEventListener('resize', resize);
 
     return () => {
+      window.removeEventListener('motech-theme', onTheme);
       window.cancelAnimationFrame(frame);
       window.removeEventListener('resize', resize);
     };

@@ -48,9 +48,9 @@ export function CircuitBackground({
         
         <defs>
           <linearGradient id="traceGrad" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#00AEEF" stopOpacity="0.12" />
-            <stop offset="50%" stopColor="#59C414" stopOpacity="0.22" />
-            <stop offset="100%" stopColor="#00AEEF" stopOpacity="0.12" />
+            <stop offset="0%" style={{ stopColor: "rgb(var(--c-accent))" }} stopOpacity="0.12" />
+            <stop offset="50%" style={{ stopColor: "rgb(var(--c-accent2))" }} stopOpacity="0.22" />
+            <stop offset="100%" style={{ stopColor: "rgb(var(--c-accent))" }} stopOpacity="0.12" />
           </linearGradient>
         </defs>
 
@@ -69,11 +69,10 @@ export function CircuitBackground({
           key={`flow-${d}`}
           d={d}
           fill="none"
-          stroke={i % 2 === 0 ? '#00AEEF' : '#59C414'}
           strokeWidth="1.8"
           strokeLinecap="round"
           className="data-flow"
-          style={{ animationDelay: `${i * 0.7}s` }} />
+          style={{ stroke: i % 2 === 0 ? 'rgb(var(--c-accent))' : 'rgb(var(--c-accent2))', animationDelay: `${i * 0.7}s` }} />
 
         )}
 
@@ -84,7 +83,7 @@ export function CircuitBackground({
             cy={cy}
             r="6"
             fill="none"
-            stroke={i % 2 === 0 ? '#00AEEF' : '#59C414'}
+            style={{ stroke: i % 2 === 0 ? 'rgb(var(--c-accent))' : 'rgb(var(--c-accent2))' }}
             strokeOpacity="0.45"
             strokeWidth="1.2" />
           
@@ -92,7 +91,7 @@ export function CircuitBackground({
             cx={cx}
             cy={cy}
             r="2"
-            fill={i % 2 === 0 ? '#00AEEF' : '#59C414'}
+            style={{ fill: i % 2 === 0 ? 'rgb(var(--c-accent))' : 'rgb(var(--c-accent2))' }}
             fillOpacity="0.7" />
           
           </g>
@@ -111,8 +110,7 @@ export function CircuitBackground({
             width="52"
             height="52"
             rx="6"
-            fill="#0B1829"
-            stroke="#C7D2DC"
+            style={{ fill: "rgb(var(--c-bg-800))", stroke: "rgb(var(--c-silver))" }}
             strokeOpacity="0.35" />
           
             <rect
@@ -122,7 +120,7 @@ export function CircuitBackground({
             height="24"
             rx="3"
             fill="none"
-            stroke={i % 2 === 0 ? '#00AEEF' : '#59C414'}
+            style={{ stroke: i % 2 === 0 ? 'rgb(var(--c-accent))' : 'rgb(var(--c-accent2))' }}
             strokeOpacity="0.6" />
           
             {[0, 1, 2, 3].map((p) =>
@@ -132,7 +130,7 @@ export function CircuitBackground({
               y1={y}
               x2={x + 10 + p * 11}
               y2={y - 10}
-              stroke="#C7D2DC"
+              style={{ stroke: "rgb(var(--c-silver))" }}
               strokeOpacity="0.3" />
             
                 <line
@@ -140,7 +138,7 @@ export function CircuitBackground({
               y1={y + 52}
               x2={x + 10 + p * 11}
               y2={y + 62}
-              stroke="#C7D2DC"
+              style={{ stroke: "rgb(var(--c-silver))" }}
               strokeOpacity="0.3" />
             
               </g>

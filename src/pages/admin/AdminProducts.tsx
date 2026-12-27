@@ -80,7 +80,7 @@ export function AdminProducts() {
         <button
           type="button"
           onClick={() => setDraft(blank())}
-          className="inline-flex items-center gap-2 rounded-full bg-electric px-5 py-2.5 text-[12.5px] font-semibold text-navy transition-colors hover:bg-electric-soft">
+          className="inline-flex items-center gap-2 rounded-full bg-electric px-5 py-2.5 text-[12.5px] font-semibold text-on-accent transition-colors hover:bg-electric-soft">
           
           <PlusIcon size={15} />
           Create product
@@ -171,7 +171,7 @@ export function AdminProducts() {
             type="button"
             onClick={save}
             disabled={busy || !draft.name}
-            className="inline-flex items-center gap-2 rounded-full bg-tech px-5 py-2.5 text-[12.5px] font-semibold text-navy transition-colors hover:bg-tech-soft disabled:opacity-60">
+            className="inline-flex items-center gap-2 rounded-full bg-tech px-5 py-2.5 text-[12.5px] font-semibold text-on-accent transition-colors hover:bg-tech-soft disabled:opacity-60">
             
               {busy && <Loader2Icon size={14} className="animate-spin" />}
               Save product

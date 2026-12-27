@@ -81,7 +81,7 @@ export function Register() {
           </p>
           <Link
           to="/login"
-          className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy transition-colors hover:bg-electric-soft">
+          className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent transition-colors hover:bg-electric-soft">
           
             Go to sign in
           </Link>
@@ -141,7 +141,7 @@ export function Register() {
         <button
           type="submit"
           disabled={busy}
-          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-navy shadow-glow transition-colors hover:bg-electric-soft disabled:opacity-70">
+          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-electric px-6 py-3.5 text-sm font-semibold text-on-accent shadow-glow transition-colors hover:bg-electric-soft disabled:opacity-70">
           
           {busy && <Loader2Icon size={16} className="animate-spin" />}
           {busy ? 'Creating account…' : 'Create account'}

@@ -20,7 +20,7 @@ export function Orders() {
         </p>
         <Link
           to="/store"
-          className="mt-6 inline-flex rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-navy">
+          className="mt-6 inline-flex rounded-full bg-electric px-5 py-3 text-[13px] font-semibold text-on-accent">
           
           Browse the store
         </Link>
